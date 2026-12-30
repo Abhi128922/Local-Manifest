@@ -14,8 +14,6 @@
 
 ## 01. Clean Flash — Fastboot + ADB Sideload
 
-\<badge color="success">Recommended for fresh installations\</badge>
-
 No slot or firmware requirements. Can be flashed over any ROM.
 
 **Step 1 — Enter Bootloader**
