@@ -48,6 +48,23 @@
 - Check whether the correct recovery was used.
 - Recheck the clean-flash instructions.
 
+### Updating to a Newer Build (Dirty Flash)
+
+-Reboot to recovery
+-Sideload ROM zip
+-Reboot
+ 
+### If Sideloading ROM Gives Error 7
+
+  Reboot to recovery
+  Enter fastbootd
+  Fastboot wipe-super super_empty.img
+  Enter recovery
+  Format data
+  Sideload the ROM zip
+   Reboot
+
+
 ## 4. Credits
 
 - Axion Os Team
