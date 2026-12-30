@@ -1,6 +1,5 @@
 # ⚡ Axion Os — Installation Guide for OnePlus 12R (Aston)
 
-# ⚡ Axion OS — Installation Guide
 ### OnePlus 12R (Aston)
 
 Welcome to Axion OS for the OnePlus 12R.
